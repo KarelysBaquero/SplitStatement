@@ -1,0 +1,18 @@
+{
+"name": "trutuel/split-statement",
+"description": "Utility for splitting PDF statement files by number of pages in each entry.",
+"type": "project",
+"require": {
+    "php": ">=7.4",
+    "setasign/tfpdf": "^1.8",
+    "setasign/fpdi": "^2.3"
+},
+"require-dev": {
+    "phpunit/phpunit": ">=9"
+},
+"autoload": {
+    "psr-4": {
+        "TruFuel\\SplitStatement\\": "src/"
+    }
+}
+}
